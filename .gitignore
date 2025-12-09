@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.next-static/
+dist/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+
+.env
+.env*.local
+
